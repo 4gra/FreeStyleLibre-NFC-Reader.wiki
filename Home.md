@@ -1,1 +1,1 @@
-Welcome to the FreeStyleLibre-NFC-Reader wiki!
+# Things that we found out so far
