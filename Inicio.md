@@ -4,3 +4,7 @@
 
 [Enlaces](https://github.com/vicktor/FreeStyleLibre-NFC-Reader/wiki/Enlaces)
 
+
+***
+
+[English info](https://github.com/vicktor/FreeStyleLibre-NFC-Reader/wiki)
