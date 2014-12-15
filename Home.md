@@ -1,3 +1,5 @@
+Welcome!
+
 # Things that we found out so far
 General: 
 * Format seems to be Little Endian Binary
