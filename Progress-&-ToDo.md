@@ -1,6 +1,7 @@
 # Things that we found out so far
 General: 
 * Format seems to be Little Endian Binary
+* The tag can only be read by the reader device that started the tag. However, this could be related to a legal issue (avoidance patient misidentification) rather than a technical issue.
 
 Layout:
 * Bytes 317 and 316 contain the number of minutes since the sensor was started (as short value). This value will stop to count up when the sensor reaches end-of-life.
