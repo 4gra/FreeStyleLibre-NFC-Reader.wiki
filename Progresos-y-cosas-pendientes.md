@@ -1,6 +1,7 @@
 # Cosas que hemos encontrado hasta el momento
 General: 
 * Format seems to be Little Endian Binary
+* La etiqueta sólo puede ser leída por el dispositivo lector que inicializó la etiqueta. Sin embargo, esto podría estar relacionado con un problema legal (evitar errores de identificación del paciente), más que una cuestión técnica.
 
 Layout:
 * Bytes 317 y 316 contienen el número de minutos desde que se inició el sensor (short value). Este valor se detendrá cuando el sensor llega al final de su vida útil.
