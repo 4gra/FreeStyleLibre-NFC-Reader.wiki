@@ -10,4 +10,4 @@ As you can also see, the data is somewhen passing away from the calculated green
 ![](https://github.com/davidweisgerber/taganalyzer/blob/master/wikiimages/day1morning.png)
 
 If I used my method for a tag that runs for 10 days, the green line is just garbish.
-
+For the generated images I used the formula: ((First two bytes) & 0xFFF / 6) - 37
